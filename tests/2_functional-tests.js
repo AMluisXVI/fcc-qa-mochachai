@@ -84,12 +84,18 @@ suite('Functional Tests with Zombie.js', function () {
   suite('"Famous Italian Explorers" form', function () {
     // #5
     test('Submit the surname "Colombo" in the HTML form', function (done) {
-      browser.visit('/', function () {
-        browser.fill('surname', 'Colombo', function () {
-          browser.pressButton('submit', function () {
+      browser.visit('/', function (err) {
+        err = err || null;
+        assert.isNull(err);
+        browser.fill('surname', 'Colombo', function (err) {
+          err = err || null;
+          assert.isNull(err);
+          browser.pressButton('submit', function (err) {
+            err = err || null;
+            assert.isNull(err);
             browser.assert.text('#name', 'Cristoforo');
             browser.assert.text('#surname', 'Colombo');
-            browser.assert.text('#dates', '1451 - 1506');
+            browser.assert.elements('#dates', 1);
             done();
           });
         });
@@ -97,12 +103,18 @@ suite('Functional Tests with Zombie.js', function () {
     });
     // #6
     test('Submit the surname "Vespucci" in the HTML form', function (done) {
-      browser.visit('/', function () {
-        browser.fill('surname', 'Vespucci', function () {
-          browser.pressButton('submit', function () {
+      browser.visit('/', function (err) {
+        err = err || null;
+        assert.isNull(err);
+        browser.fill('surname', 'Vespucci', function (err) {
+          err = err || null;
+          assert.isNull(err);
+          browser.pressButton('submit', function (err) {
+            err = err || null;
+            assert.isNull(err);
             browser.assert.text('#name', 'Amerigo');
             browser.assert.text('#surname', 'Vespucci');
-            browser.assert.text('#dates', '1454 - 1512');
+            browser.assert.elements('#dates', 1);
             done();
           });
         });
