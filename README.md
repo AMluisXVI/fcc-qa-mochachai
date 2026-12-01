@@ -1,16 +1,18 @@
-# Quality Assurance with Chai: freeCodeCamp
+<div align="center">
 
-![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=flat-square&logo=mocha&logoColor=white)
-![Chai](https://img.shields.io/badge/Chai-A30701?style=flat-square&logo=chai&logoColor=white)
-![chai-http](https://img.shields.io/badge/chai--http-integration-ff7ac6?style=flat-square)
-![Zombie.js](https://img.shields.io/badge/Zombie.js-headless_browser-4b5563?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<img src=".github/readme/header.svg" width="100%" alt="Quality Assurance with Chai: freeCodeCamp"/>
+
+![Mocha](https://img.shields.io/badge/Mocha-000000?style=flat-square&logo=mocha&logoColor=8D6748) ![Chai](https://img.shields.io/badge/Chai-000000?style=flat-square&logo=chai&logoColor=A30701) ![chai-http](https://img.shields.io/badge/chai--http-integration-ff7ac6?style=flat-square&labelColor=000000) ![Zombie.js](https://img.shields.io/badge/Zombie.js-headless_browser-8b949e?style=flat-square&labelColor=000000) ![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933)
+
+</div>
 
 Mis soluciones a los 25 retos de **Quality Assurance and Testing with Chai** del certificado Quality Assurance de freeCodeCamp: pruebas unitarias con las aserciones de Chai, pruebas de integración de una API con `chai-http` y pruebas funcionales con un navegador headless.
 
 My solutions to the 25 **Quality Assurance and Testing with Chai** challenges of the freeCodeCamp Quality Assurance certificate: unit tests with Chai assertions, API integration tests with `chai-http`, and functional tests with a headless browser.
 
-## Qué se prueba / What is tested
+<a id="qué-se-prueba--what-is-tested"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="Qué se prueba / What is tested"/>
+
 
 | Suite | Tests | Técnicas / Techniques |
 |---|:---:|---|
@@ -25,14 +27,18 @@ My solutions to the 25 **Quality Assurance and Testing with Chai** challenges of
 
 Total: **25 tests** in `tests/1_unit-tests.js` and `tests/2_functional-tests.js`.
 
-## Ejecutar / Run
+<a id="ejecutar--run"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="Ejecutar / Run"/>
+
 
 ```bash
 npm install
 npm start        # starts the server; the fCC test runner executes the suites
 ```
 
-## Estructura / Structure
+<a id="estructura--structure"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Estructura / Structure"/>
+
 
 ```
 ├── server.js                 # Express app under test
@@ -44,3 +50,16 @@ npm start        # starts the server; the fCC test runner executes the suites
 ```
 
 Basado en el boilerplate oficial de freeCodeCamp. / Based on the official freeCodeCamp boilerplate.
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
