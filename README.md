@@ -2,7 +2,7 @@
 
 <img src=".github/readme/header.svg" width="100%" alt="Quality Assurance with Chai: freeCodeCamp"/>
 
-![Mocha](https://img.shields.io/badge/Mocha-000000?style=flat-square&logo=mocha&logoColor=8D6748) ![Chai](https://img.shields.io/badge/Chai-000000?style=flat-square&logo=chai&logoColor=A30701) ![chai-http](https://img.shields.io/badge/chai--http-integration-ff7ac6?style=flat-square&labelColor=000000) ![Zombie.js](https://img.shields.io/badge/Zombie.js-headless_browser-8b949e?style=flat-square&labelColor=000000) ![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933)
+[![Tests](https://github.com/AMluisXVI/fcc-qa-mochachai/actions/workflows/tests.yml/badge.svg)](https://github.com/AMluisXVI/fcc-qa-mochachai/actions/workflows/tests.yml) ![Mocha](https://img.shields.io/badge/Mocha-000000?style=flat-square&logo=mocha&logoColor=8D6748) ![Chai](https://img.shields.io/badge/Chai-000000?style=flat-square&logo=chai&logoColor=A30701) ![chai-http](https://img.shields.io/badge/chai--http-integration-ff7ac6?style=flat-square&labelColor=000000) ![Zombie.js](https://img.shields.io/badge/Zombie.js-headless_browser-8b949e?style=flat-square&labelColor=000000) ![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933)
 
 </div>
 
@@ -33,8 +33,11 @@ Total: **25 tests** in `tests/1_unit-tests.js` and `tests/2_functional-tests.js`
 
 ```bash
 npm install
+npm test         # runs the 25 unit and functional tests (Mocha + Chai + Zombie.js)
 npm start        # starts the server; the fCC test runner executes the suites
 ```
+
+GitHub Actions ejecuta `npm test` en cada push y pull request. / GitHub Actions runs `npm test` on every push and pull request.
 
 <a id="estructura--structure"></a>
 <img src=".github/readme/s03.svg" width="100%" alt="Estructura / Structure"/>
